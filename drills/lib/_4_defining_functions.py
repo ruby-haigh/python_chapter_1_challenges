@@ -37,7 +37,8 @@ def add_ten(number):
 #   Call:    say_hello()
 #   Returns: "hello"
 
-
+def say_hello():
+    return "hello"
 
 # Method name: say_goodbye
 # Purpose: returns the string 'goodbye'
@@ -46,6 +47,8 @@ def add_ten(number):
 #   Call:    say_goodbye()
 #   Returns: "goodbye"
 
+def say_goodbye():
+    return "goodbye"
 
 
 # Method name: say_hello_to
@@ -55,6 +58,8 @@ def add_ten(number):
 #   Call:    say_hello_to("Sam")
 #   Returns: "Hello, Sam!"
 
+def say_hello_to(name):
+    return f"Hello, {name}!"
 
 
 # Method name: say_goodbye_to
@@ -64,7 +69,8 @@ def add_ten(number):
 #   Call:    say_goodbye_to("Sam")
 #   Returns: "Goodbye, Sam!"
 
-
+def say_goodbye_to(name):
+    return f"Goodbye, {name}!"
 
 # Method name: square
 # Purpose: multiplies the given number by itself
@@ -73,6 +79,8 @@ def add_ten(number):
 #   Call:    square(5)
 #   Returns: 25
 
+def square(num):
+    return num**2
 
 
 # Method name: divisible_by_three
@@ -84,6 +92,11 @@ def add_ten(number):
 #   Call:    divisible_by_three(10)
 #   Returns: False
 
+def divisible_by_three(num):
+    if num % 3 == 0:
+        return True
+    else:
+        return False
 
 
 # Method name: add
@@ -93,6 +106,8 @@ def add_ten(number):
 #   Call:    add(5, 10)
 #   Returns: 15
 
+def add(num1, num2):
+    return num1 + num2
 
 
 # Method name: multiply
@@ -102,7 +117,8 @@ def add_ten(number):
 #   Call:    multiply(5, 10)
 #   Returns: 50
 
-
+def multiply(num1, num2):
+    return num1*num2
 
 # Method name: add_number_strings
 # Purpose: adds two numbers given as strings
@@ -112,7 +128,8 @@ def add_ten(number):
 #   Returns: 15
 # Note: return value should be a number, not a string
 
-
+def add_number_strings(string1, string2):
+    return int(string1)+ int(string2)
 
 # Method name: multiply_number_strings
 # Purpose: multiplies two numbers given as strings
@@ -121,7 +138,8 @@ def add_ten(number):
 #   Call:    multiply_number_strings("5", "10")
 #   Returns: 50
 # Note: return value should be a number, not a string
-
+def multiply_number_strings(string1, string2):
+    return int(string1)*int(string2)
 
 
 # Method name: both_odd
@@ -135,7 +153,11 @@ def add_ten(number):
 #   Call:    both_odd(6, 10)
 #   Returns: False
 
-
+def both_odd(num1, num2):
+    if num1 % 2 == 1 and num2 % 2 == 1:
+        return True
+    else:
+        return False
 
 # Method name: both_even
 # Purpose: returns true if both numbers are even
@@ -148,7 +170,11 @@ def add_ten(number):
 #   Call:    both_even(5, 11)
 #   Returns: False
 
-
+def both_even(num1, num2):
+    if num1 % 2 == 0 and num2 % 2 == 0:
+        return True
+    else:
+        return False
 
 # Method name: one_odd
 # Purpose: returns true if at least one number is odd
@@ -161,7 +187,11 @@ def add_ten(number):
 #   Call:    one_odd(4, 8)
 #   Returns: False
 
-
+def one_odd(num1, num2):
+    if num1 % 2 == 1 or num2 % 2 == 1:
+        return True
+    else:
+        return False
 
 # Method name: one_even
 # Purpose: returns true if at least one number is even
@@ -174,7 +204,11 @@ def add_ten(number):
 #   Call:    one_even(5, 9)
 #   Returns: False
 
-
+def one_even(num1, num2):
+    if num1 % 2 == 0 or num2 % 2 == 0:
+        return True
+    else:
+        return False
 
 # Method name: truncate_string
 # Purpose: truncates (shortens) a string to 10 characters
@@ -190,7 +224,11 @@ def add_ten(number):
 #   Call:    truncate_string("Short")
 #   Returns: "Short"
 
-
+def truncate_string(string):
+    if len(string) > 10:
+        return f"{string[0:10]}..."
+    else:
+        return string
 
 # Congrats, you're done with this file. Take a look in the curriculum for
 # instructions on moving onto the Programming Challenge.
