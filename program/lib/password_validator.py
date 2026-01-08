@@ -18,5 +18,17 @@
 # == YOUR CODE ==
 
 def is_valid(password):
-    pass # Your code goes here (delete the `pass`)
+    if not isinstance(password, str):
+        return "Must input a string"
 
+    symbols = ['!', '@', '$', '%', '&']
+
+    if len(password) > 7:
+        for char in password:
+            if char in symbols:
+                return True
+            else:
+                continue
+        return False
+    else:
+        return False
